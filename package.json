@@ -1,0 +1,62 @@
+{
+  "name": "cropcover",
+  "version": "1.0.0",
+  "description": "CropCover - Protecting Farmers, Ensuring Harvests. A smart contract-based parametric weather insurance platform.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "setup": "node scripts/setup.js",
+    "deploy:coston2": "hardhat run scripts/deploy.js --network coston2",
+    "deploy:coston": "hardhat run scripts/deploy.js --network coston",
+    "deploy:flare": "hardhat run scripts/deploy.js --network flare",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "test": "hardhat test",
+    "test:coverage": "hardhat coverage",
+    "compile": "hardhat compile",
+    "clean": "hardhat clean",
+    "node": "hardhat node",
+    "verify:coston2": "hardhat verify --network coston2",
+    "verify:coston": "hardhat verify --network coston",
+    "verify:flare": "hardhat verify --network flare"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^4.9.0",
+    "@tanstack/react-query": "^4.35.0",
+    "autoprefixer": "^10.4.16",
+    "axios": "^1.6.0",
+    "ethers": "^6.8.0",
+    "lucide-react": "^0.292.0",
+    "next": "^14.0.0",
+    "postcss": "^8.4.31",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "recharts": "^2.8.0",
+    "tailwindcss": "^3.3.0",
+    "wagmi": "^1.4.0",
+    "web3": "^4.0.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@types/node": "^20.8.0",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "eslint": "^8.52.0",
+    "eslint-config-next": "^14.0.0",
+    "hardhat": "^2.19.0",
+    "typescript": "^5.2.0"
+  },
+  "keywords": [
+    "blockchain",
+    "insurance",
+    "agriculture",
+    "flare",
+    "smart-contracts",
+    "parametric-insurance",
+    "weather-data"
+  ],
+  "author": "CropCover Team",
+  "license": "MIT"
+}
